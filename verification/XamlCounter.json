@@ -1,0 +1,9 @@
+{
+  "success": true,
+  "passed": [
+    "XAML Click handlers update TextBlock",
+    "reset handler",
+    "Grid/UniformGrid layout measured without showing a window"
+  ],
+  "error": null
+}

@@ -1,0 +1,16 @@
+{
+  "success": true,
+  "passed": [
+    "empty dialog cannot confirm",
+    "input change refreshes CanExecute",
+    "confirmation returns trimmed data",
+    "cancel event",
+    "menu command parameter and check state",
+    "dialog delegate result consumed",
+    "cancelled dialog adds nothing",
+    "XAML disabled confirmation binding",
+    "XAML confirmation enabled after valid input",
+    "ApplicationCommands.Open handler registered"
+  ],
+  "error": null
+}

@@ -1,0 +1,11 @@
+{
+  "success": true,
+  "passed": [
+    "SQLite persistence, trim, case-insensitive search",
+    "rating descending order",
+    "invalid input does not change DB",
+    "WinForms controls and data binding initialized",
+    "delete persists after reopen"
+  ],
+  "error": null
+}
