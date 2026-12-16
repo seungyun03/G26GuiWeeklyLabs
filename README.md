@@ -2,6 +2,23 @@
 
 20230010 강승윤
 
+## PDF 프로젝트 이름에 맞춘 저장소
+
+각 PDF의 프로젝트 생성 부분에 적힌 이름으로 별도 저장소를 정리했습니다. 아래 주소를 사용합니다. 이 저장소는 이전 통합본과 검증 기록을 보관합니다.
+
+| 수업 주차 | 저장소 |
+|---|---|
+| 03·04·05 | [G26W03MFC](https://github.com/seungyun03/G26W03MFC) |
+| 06 | [G26W06WFCounter](https://github.com/seungyun03/G26W06WFCounter), [G26W07WFCardDealer](https://github.com/seungyun03/G26W07WFCardDealer) |
+| 07 | [G26W07WFSongList](https://github.com/seungyun03/G26W07WFSongList) |
+| 08 | [G26W08WPFCounter](https://github.com/seungyun03/G26W08WPFCounter), [G26W08WPFLayout](https://github.com/seungyun03/G26W08WPFLayout) |
+| 10 | [G26W08WPFCounter](https://github.com/seungyun03/G26W08WPFCounter) |
+| 11 | [G26W10WPFCardDealer](https://github.com/seungyun03/G26W10WPFCardDealer), [G26W12WPFControls](https://github.com/seungyun03/G26W12WPFControls) |
+| 12 | [G26W12WPFDialog](https://github.com/seungyun03/G26W12WPFDialog), [G26W12WPFMenu](https://github.com/seungyun03/G26W12WPFMenu) |
+| 14 | [G26W13WPFDataGrid](https://github.com/seungyun03/G26W13WPFDataGrid), [G26W14WPFDataManager](https://github.com/seungyun03/G26W14WPFDataManager) |
+
+프로젝트 이름의 숫자는 PDF 원문을 따릅니다. 예를 들어 14주차 DataGrid PDF의 프로젝트 이름은 G26W13WPFDataGrid입니다.
+
 `2026수업자료(notion)`의 각 주차 PDF를 기준으로 정리한 실행 가능한 Windows 실습입니다. 각 폴더는 독립 프로젝트이며, 공통 카드 모델·이미지·검증 코드는 Shared와 Assets에서 사용합니다.
 
 | 주차 | 폴더 | 실습 내용 |
